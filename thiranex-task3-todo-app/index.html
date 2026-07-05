@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List | Thiranex Task 3</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <h1>📝 To-Do List</h1>
+            <p>Manage your daily tasks efficiently</p>
+        </header>
+
+        <!-- Add Task Section -->
+        <section class="task-input">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter a new task..."
+                autocomplete="off"
+            >
+
+            <button id="addTaskBtn">
+                Add Task
+            </button>
+
+        </section>
+
+        <!-- Filter Buttons -->
+        <section class="filters">
+
+            <button class="filter-btn active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="active">
+                Active
+            </button>
+
+            <button class="filter-btn" data-filter="completed">
+                Completed
+            </button>
+
+        </section>
+
+        <!-- Task List -->
+        <section class="task-container">
+
+            <ul id="taskList">
+                <!-- Tasks will be added dynamically -->
+            </ul>
+
+        </section>
+
+        <!-- Empty State -->
+        <section id="emptyState">
+
+            <p>No tasks yet.</p>
+            <small>Add your first task!</small>
+
+        </section>
+
+        <!-- Statistics -->
+        <footer class="stats">
+
+            <div>Total: <span id="totalTasks">0</span></div>
+
+            <div>Completed: <span id="completedTasks">0</span></div>
+
+            <div>Remaining: <span id="remainingTasks">0</span></div>
+
+        </footer>
+
+        <!-- Clear Completed Button -->
+        <div class="clear-section">
+
+            <button id="clearCompletedBtn">
+                Clear Completed
+            </button>
+
+        </div>
+
+    </main>
+
+    <script src="js/state.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+</html>
